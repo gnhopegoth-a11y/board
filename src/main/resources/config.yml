@@ -1,0 +1,33 @@
+# UnstableBoard config. Colors use & codes.
+# Built-in placeholders:
+#   %player% %rank% %coins% %gems% %arena% %ping% %kills% %deaths% %rotation%
+# If PlaceholderAPI is installed, any %placeholder% from it works too.
+# Use at most 15 lines. Lines that are only spaces become blank spacers.
+
+title: "&d&lUNSTABLE ROLL"
+
+# The \uE000-\uE008 characters are icons from the UnstableRoll resource pack.
+# Without the pack players see empty boxes, so remove them if you don't use it.
+lines:
+  - "&d%player%"
+  - "\uE000 &fRANK: &d%rank%"
+  - "\uE001 &fCOINS: &a%coins%"
+  - "\uE002 &fGEMS: &a%gems%"
+  - "\uE003 &fARENA: &a%arena%"
+  - "\uE004 &fPING: &a%ping%"
+  - " "
+  - "\uE005 &fKILLS: &a%kills%"
+  - "\uE006 &fDEATHS: &a%deaths%"
+  - "\uE007 &fROTATION: &a%rotation%"
+  - "  "
+  - "\uE008 &dunstableroll.net"
+
+# How often the rotation timer resets (minutes). Counts down from this.
+rotation-minutes: 20
+
+# Defaults for players with no saved value.
+defaults:
+  rank: "Member"
+  arena: "Lobby"
+  coins: 0
+  gems: 0
