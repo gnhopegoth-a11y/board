@@ -1,0 +1,18 @@
+name: UnstableBoard
+version: '${project.version}'
+main: net.unstableroll.board.UnstableBoard
+api-version: '1.21'
+description: Sidebar scoreboard for UnstableRoll
+softdepend: [PlaceholderAPI]
+commands:
+  board:
+    description: Toggle your sidebar scoreboard
+    usage: /board
+  unstableboard:
+    description: Admin command for UnstableBoard
+    usage: /unstableboard <reload|set <player> <coins|gems|arena|rank> <value>>
+    permission: unstableboard.admin
+permissions:
+  unstableboard.admin:
+    description: Reload the config and edit player board values
+    default: op
